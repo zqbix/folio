@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'" />
+  <meta name="viewport"    content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color"  content="#121212" />
+  <meta name="robots"       content="noindex, nofollow" />
+  <meta name="referrer"     content="no-referrer" />
+  <meta name="author"       content="zqbix" />
+
+  <link rel="icon"             href="../img/favicon.svg"          type="image/svg+xml" />
+  <link rel="icon"             href="../img/favicon.png"          type="image/png" />
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" sizes="180x180" />
+
+  <title>zqbix — folio</title>
+
+  <link rel="preload" href="../font/federo.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./index.json"         as="fetch"                  crossorigin />
+
+  <link rel="stylesheet" href="./index.css" />
+  <script src="./index.js" defer></script>
+
+</head>
+
+<body>
+
+  <main>
+
+    <header>
+      <h1>folio-dump</h1>
+    </header>
+
+    <template id="grid-item">
+      <a class="cell" target="_blank" rel="noopener noreferrer" tabindex="0">
+        <img class="thumb" loading="lazy" decoding="async">
+        <p class="title"></p>
+        <p class="info"></p>
+      </a>
+    </template>
+
+    <section class="grid" aria-label="project archive"></section>
+
+  </main>
+
+</body>
+</html>
